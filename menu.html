@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Menu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=favorite" />
+</head>
+<style>
+    body {
+        background-color: #f5e0c9;
+        color: #442723;
+    }
+
+    h1 {
+        margin: 20px;
+        color: #3e2723;
+    }
+
+
+    .border {
+        background-color: #ffe0b2;
+    }
+
+    img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="heading text-center">
+                <h2>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="30" fill="currentColor"
+                        class="bi bi-gift-fill" viewBox="0 0 16 16">
+                        <path
+                            d="M3 2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0v.006c0 .07 0 .27-.038.494H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2.038A3 3 0 0 1 3 2.506zm1.068.5H7v-.5a1.5 1.5 0 1 0-3 0c0 .085.002.274.045.43zM9 3h2.932l.023-.07c.043-.156.045-.345.045-.43a1.5 1.5 0 0 0-3 0zm6 4v7.5a1.5 1.5 0 0 1-1.5 1.5H9V7zM2.5 16A1.5 1.5 0 0 1 1 14.5V7h6v9z" />
+                    </svg>
+                    Taste of Jaffna Chocolates
+                    <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="24px"
+                        fill="#3e2023">
+                        <path
+                            d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                    </svg>
+                </h2>
+            </div>
+        </header>
+
+        <!-- search bar -->
+         <div class="search d-flex" style="margin-left: 450px;">
+            <div class="icon p-1 ms-1 rounded-start-pill" style="background-color: #FFFFFF;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+</svg></div>
+            <input type="search" placeholder="Search for Chocolate" id="search" class="search border-0 rounded-end-pill" style="background-color: #FFF3E0;">
+        </div>
+
+        <!-- 1st row -->
+        <div class="row">
+            <div class="col rounded-4 text-center" style="background-color: #fff3e0; width: 20px; ">
+                <img src="https://www.lirchocolates.com/cdn/shop/articles/dark-chocolate-benefit_1200x630.png?v=1720527187"
+                    alt="" height="200px" width="200px">
+                <h4>Dark Chocolate</h4>
+                <p>70% cocoa, rich finish</p>
+                <span class="border border-0 rounded-pill p-1">Rs.1800</span>
+                <br>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                    class="bi bi-gift-fill " viewBox="0 0 16 16">
+                    <path
+                        d="M3 2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0v.006c0 .07 0 .27-.038.494H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2.038A3 3 0 0 1 3 2.506zm1.068.5H7v-.5a1.5 1.5 0 1 0-3 0c0 .085.002.274.045.43zM9 3h2.932l.023-.07c.043-.156.045-.345.045-.43a1.5 1.5 0 0 0-3 0zm6 4v7.5a1.5 1.5 0 0 1-1.5 1.5H9V7zM2.5 16A1.5 1.5 0 0 1 1 14.5V7h6v9z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="24px"
+                    fill="#3e2023">
+                    <path
+                        d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                </svg>
+            </div>
+
+            <div class="col  m-2 rounded-4 text-center" style="background-color: #fff3e0;">
+                <img src="https://thumbs.dreamstime.com/b/delicious-honey-cake-slice-rich-chocolate-topping-served-white-plate-triangular-topped-glossy-layer-rests-reveals-348213523.jpg"
+                    alt="truffle-delight" height="200px" width="200px">
+                <h4>Truffle Delight</h4>
+                <p>Soft ganace with cocoa dust.</p>
+                <span class="border border-0 rounded-pill p-1">Rs.2200</span>
+                <br>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                    class="bi bi-gift-fill " viewBox="0 0 16 16">
+                    <path
+                        d="M3 2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0v.006c0 .07 0 .27-.038.494H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2.038A3 3 0 0 1 3 2.506zm1.068.5H7v-.5a1.5 1.5 0 1 0-3 0c0 .085.002.274.045.43zM9 3h2.932l.023-.07c.043-.156.045-.345.045-.43a1.5 1.5 0 0 0-3 0zm6 4v7.5a1.5 1.5 0 0 1-1.5 1.5H9V7zM2.5 16A1.5 1.5 0 0 1 1 14.5V7h6v9z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="24px"
+                    fill="#3e2023">
+                    <path
+                        d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                </svg>
+            </div>
+
+            <div class="col  m-2 rounded-4 text-center" style="background-color: #fff3e0;">
+                <img src="https://media-assets.swiggy.com/swiggy/image/upload/f_auto,q_auto,fl_lossy/RX_THUMBNAIL/IMAGES/VENDOR/2024/10/21/ad12a46c-d677-419e-9358-e3e1c18edae6_976209.jpg"
+                    alt="white-chocolate" height="200px" width="200px">
+                <h4>White Chocolate</h4>
+                <p>Creamy vanilla treat.</p>
+                <span class="border border-0 rounded-pill p-1">Rs.1700</span>
+                <br>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                    class="bi bi-gift-fill " viewBox="0 0 16 16">
+                    <path
+                        d="M3 2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0v.006c0 .07 0 .27-.038.494H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2.038A3 3 0 0 1 3 2.506zm1.068.5H7v-.5a1.5 1.5 0 1 0-3 0c0 .085.002.274.045.43zM9 3h2.932l.023-.07c.043-.156.045-.345.045-.43a1.5 1.5 0 0 0-3 0zm6 4v7.5a1.5 1.5 0 0 1-1.5 1.5H9V7zM2.5 16A1.5 1.5 0 0 1 1 14.5V7h6v9z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="24px"
+                    fill="#3e2023">
+                    <path
+                        d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                </svg>
+            </div>
+
+            <div class="col  m-2 rounded-4 text-center" style="background-color: #fff3e0;">
+                <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSo852NHyAzh_9iLz5mGkO1kky1wut5SOofx_okOiAYx7ptojbU"
+                    alt="" height="200px" width="200px">
+                <h4>Nutty Crunch</h4>
+                <p>Loaded wuth almonds & hazelnuts.</p>
+                <span class="border border-0 rounded-pill p-1">Rs.2200</span>
+                <br>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                    class="bi bi-gift-fill " viewBox="0 0 16 16">
+                    <path
+                        d="M3 2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0v.006c0 .07 0 .27-.038.494H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2.038A3 3 0 0 1 3 2.506zm1.068.5H7v-.5a1.5 1.5 0 1 0-3 0c0 .085.002.274.045.43zM9 3h2.932l.023-.07c.043-.156.045-.345.045-.43a1.5 1.5 0 0 0-3 0zm6 4v7.5a1.5 1.5 0 0 1-1.5 1.5H9V7zM2.5 16A1.5 1.5 0 0 1 1 14.5V7h6v9z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="24px"
+                    fill="#3e2023">
+                    <path
+                        d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                </svg>
+            </div>
+
+        </div>
+
+        <!-- 2nd row -->
+        <div class="row">
+            <div class="col  m-2 rounded-4 text-center" style="background-color: #fff3e0;">
+                <img src="https://www.crazyforcrust.com/wp-content/uploads/2021/10/Caramel-Cheesecake-Pie-28-768x1152.jpg"
+                    alt="" height="200px" width="200px">
+                <h4>Caramel Melt</h4>
+                <p>Liquid caramel inside.</p>
+                <span class="border border-0 rounded-pill p-1">Rs.1900</span>
+                <br>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                    class="bi bi-gift-fill " viewBox="0 0 16 16">
+                    <path
+                        d="M3 2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0v.006c0 .07 0 .27-.038.494H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2.038A3 3 0 0 1 3 2.506zm1.068.5H7v-.5a1.5 1.5 0 1 0-3 0c0 .085.002.274.045.43zM9 3h2.932l.023-.07c.043-.156.045-.345.045-.43a1.5 1.5 0 0 0-3 0zm6 4v7.5a1.5 1.5 0 0 1-1.5 1.5H9V7zM2.5 16A1.5 1.5 0 0 1 1 14.5V7h6v9z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="24px"
+                    fill="#3e2023">
+                    <path
+                        d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                </svg>
+            </div>
+
+            <div class="col  m-2 rounded-4 text-center" style="background-color: #fff3e0;">
+                <img src="https://i.pinimg.com/236x/d8/cd/ca/d8cdca416eaca88b7bd47d74a8b97063.jpg" alt="" height="200px"
+                    width="200px">
+                <h4>Fruit Nut Bar</h4>
+                <p>Sweet fruits & nut blend.</p>
+                <span class="border border-0 rounded-pill p-1">Rs.1950</span>
+                <br>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                    class="bi bi-gift-fill " viewBox="0 0 16 16">
+                    <path
+                        d="M3 2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0v.006c0 .07 0 .27-.038.494H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2.038A3 3 0 0 1 3 2.506zm1.068.5H7v-.5a1.5 1.5 0 1 0-3 0c0 .085.002.274.045.43zM9 3h2.932l.023-.07c.043-.156.045-.345.045-.43a1.5 1.5 0 0 0-3 0zm6 4v7.5a1.5 1.5 0 0 1-1.5 1.5H9V7zM2.5 16A1.5 1.5 0 0 1 1 14.5V7h6v9z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="24px"
+                    fill="#3e2023">
+                    <path
+                        d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                </svg>
+            </div>
+
+            <div class="col  m-2 rounded-4 text-center" style="background-color: #fff3e0; height: ;">
+                <img src="https://5.imimg.com/data5/SELLER/Default/2025/4/503549010/WS/KP/SC/227734232/hazelnut-chocolate-500x500.jpg"
+                    alt="" height="200px" width="200px">
+                <h4>Hazelnut Bliss</h4>
+                <p>Whole hazelnuts in dark choco</p>
+                <span class="border rounded-pill p-1">Rs.2100</span>
+                <br>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                    class="bi bi-gift-fill " viewBox="0 0 16 16">
+                    <path
+                        d="M3 2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0v.006c0 .07 0 .27-.038.494H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2.038A3 3 0 0 1 3 2.506zm1.068.5H7v-.5a1.5 1.5 0 1 0-3 0c0 .085.002.274.045.43zM9 3h2.932l.023-.07c.043-.156.045-.345.045-.43a1.5 1.5 0 0 0-3 0zm6 4v7.5a1.5 1.5 0 0 1-1.5 1.5H9V7zM2.5 16A1.5 1.5 0 0 1 1 14.5V7h6v9z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="24px"
+                    fill="#3e2023">
+                    <path
+                        d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                </svg>
+            </div>
+
+            <div class="col  m-2 rounded-4 text-center" style="background-color: #fff3e0;">
+                <img src="https://moonandspoonandyum.com/wp-content/uploads/2023/08/mocha-protein-bars.jpg" alt=""
+                    height="200px" width="200px">
+                <h4>Mocha Bar</h4>
+                <p>Coffee infused delight</p>
+                <span class="border border-0 rounded-pill p-1">Rs.1800</span>
+                <br>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                    class="bi bi-gift-fill " viewBox="0 0 16 16">
+                    <path
+                        d="M3 2.5a2.5 2.5 0 0 1 5 0 2.5 2.5 0 0 1 5 0v.006c0 .07 0 .27-.038.494H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H1a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2.038A3 3 0 0 1 3 2.506zm1.068.5H7v-.5a1.5 1.5 0 1 0-3 0c0 .085.002.274.045.43zM9 3h2.932l.023-.07c.043-.156.045-.345.045-.43a1.5 1.5 0 0 0-3 0zm6 4v7.5a1.5 1.5 0 0 1-1.5 1.5H9V7zM2.5 16A1.5 1.5 0 0 1 1 14.5V7h6v9z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="24px"
+                    fill="#3e2023">
+                    <path
+                        d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Z" />
+                </svg>
+            </div>
+        </div>
+
+        <div class="btn-group " role="group" aria-label="Button group with nested dropdown">
+            <button type="button" class="btn btn-light">Previous</button>
+            <button type="button" class="btn btn-light">1</button>
+            <button type="button" class="btn btn-light">2</button>
+            <button type="button" class="btn btn-light">Next</button>
+
+
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>
